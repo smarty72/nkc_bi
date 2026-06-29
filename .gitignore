@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-server
+.tmp
+.env.local
+.env.production
+*.log
